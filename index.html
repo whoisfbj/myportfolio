@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+  <span class="logo">Okoh Joshua</span>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="theme-toggle" id="themeToggle">🌙</button>
+</nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Hi, I'm <span class="highlight">Joshua</span>,<br>
+  a <span class="typed"></span><span class="cursor">|</span>
+</h1>
+      <p>I build beautiful things for the web. Based in Ibadan, Nigeria.</p>
+      <a href="#projects" class="btn">See My Work</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a web designer and developer passionate about creating clean, 
+        functional, and visually appealing websites. I'm currently learning 
+        and building my skills one project at a time.
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <div class="projects" id="projects">
+  <h2>My Projects</h2>
+
+  <!-- Filter buttons -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="html">HTML/CSS</button>
+    <button class="filter-btn" data-filter="js">JavaScript</button>
+  </div>
+
+  <div class="project-grid">
+    <div class="project-card" data-tag="html">
+      <div class="project-thumb">🪪</div>
+      <h3>Profile Card</h3>
+      <p>A clean profile card built with HTML & CSS.</p>
+      <a href="profile-card/index.html" class="project-link">View →</a>
+    </div>
+
+    <div class="project-card" data-tag="html">
+      <div class="project-thumb">🌐</div>
+      <h3>Portfolio Site</h3>
+      <p>This site! A personal landing page.</p>
+      <a href="#" class="project-link">View →</a>
+    </div>
+
+    <div class="project-card" data-tag="js">
+  <div class="project-thumb">✅</div>
+  <h3>To-Do App</h3>
+  <p>A task manager with filtering and localStorage. Built with vanilla JS.</p>
+  <a href="todo-app/index.html" class="project-link">View →</a>
+</div>
+
+<div class="project-card" data-tag="js">
+  <div class="project-thumb">🧮</div>
+  <h3>Calculator</h3>
+  <p>A fully functional calculator with keyboard support, built with vanilla JS.</p>
+  <a href="calculator/index.html" class="project-link">View →</a>
+</div>
+</div>
+
+    
+
+
+
+<!-- CONTACT / FOOTER -->
+    <footer class="contact" id="contact">
+      <h2>Let's Connect</h2>
+      <p>I'm always open to new opportunities and collaborations.</p>
+      <div class="footer-links">
+        <a href="#">Twitter</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="mailto:okohjosh321@gmail.com">Email Me</a>
+      </div>
+      <p class="copyright">© 2026 Okoh Joshua. Built with HTML,CSS & Javascript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <div class="modal-overlay" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose">✕</button>
+    <iframe id="modalFrame" src="" frameborder="0"></iframe>
+  </div>
+</div>
+  </body>
+</html>

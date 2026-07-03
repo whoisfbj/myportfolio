@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.back {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  text-decoration: none;
+  color: #6c63ff;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Calculator shell */
+.calculator {
+  background: #1e1e2e;
+  border-radius: 24px;
+  padding: 1.5rem;
+  width: 320px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Display */
+.display {
+  background: #12121f;
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+  text-align: right;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.expression {
+  font-size: 0.85rem;
+  color: #555;
+  min-height: 1.2em;
+  word-break: break-all;
+}
+
+.result {
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: #ffffff;
+  word-break: break-all;
+}
+
+/* Button grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+/* Base button */
+.btn {
+  padding: 1.1rem;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.1s, filter 0.1s;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.93);
+  filter: brightness(0.85);
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+/* Number buttons */
+.btn-number {
+  background: #2a2a3e;
+  color: #ffffff;
+}
+
+.btn-number:hover {
+  background: #33334d;
+}
+
+/* Operator buttons */
+.btn-operator {
+  background: #3d3d5c;
+  color: #a78bfa;
+  font-size: 1.2rem;
+}
+
+.btn-operator:hover {
+  background: #4a4a6e;
+}
+
+/* Active operator highlight */
+.btn-operator.active {
+  background: #6c63ff;
+  color: white;
+}
+
+/* Clear button */
+.btn-clear {
+  background: #3d2a2a;
+  color: #f87171;
+}
+
+.btn-clear:hover {
+  background: #4d3535;
+}
+
+/* Action button (backspace) */
+.btn-action {
+  background: #2a3040;
+  color: #94a3b8;
+  font-size: 1.2rem;
+}
+
+.btn-action:hover {
+  background: #333d52;
+}
+
+/* Equals button */
+.btn-equals {
+  background: #6c63ff;
+  color: white;
+  font-size: 1.3rem;
+}
+
+.btn-equals:hover {
+  background: #574fd6;
+}
